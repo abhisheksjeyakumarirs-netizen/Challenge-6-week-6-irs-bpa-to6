@@ -1,0 +1,68 @@
+{
+ "challenge": "to6-week6-cited-assistant",
+ "written_at": "2026-12-18T16:41:13Z",
+ "source": "live",
+ "join": "own",
+ "runs": [
+  {
+   "name": "k3",
+   "params": {
+    "index": "course.learner_10.passages_index",
+    "passages": 3,
+    "access_labels": "public",
+    "clause": true,
+    "passages_as_data": true,
+    "model": "databricks-gpt-6-luna"
+   },
+   "metrics": {
+    "hit_rate": 1.0,
+    "abstain_share": 1.0,
+    "marked_right_share": 1.0
+   },
+   "question_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    101,
+    102
+   ],
+   "mlflow_run_id": "7aaa6f6fb43741548e390999cc3cd024",
+   "kept_at": "2026-12-18T16:41:03Z",
+   "source": "live"
+  },
+  {
+   "name": "k5",
+   "params": {
+    "index": "course.learner_10.passages_index",
+    "passages": 5,
+    "access_labels": "public",
+    "clause": true,
+    "passages_as_data": true,
+    "model": "databricks-gpt-6-luna"
+   },
+   "metrics": {
+    "hit_rate": 1.0,
+    "abstain_share": 1.0,
+    "marked_right_share": null
+   },
+   "question_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    101,
+    102
+   ],
+   "mlflow_run_id": "a3d609acb1a747098a3374ae6688c363",
+   "kept_at": "2026-12-18T16:41:13Z",
+   "source": "live"
+  }
+ ]
+}
